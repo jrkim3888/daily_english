@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "archivedAt": "2026-11-28T23:30:00.580669Z",
+  "today_study": {
+    "date": "2026-11-29",
+    "generatedAt": "2026-11-28T23:30:00.106427Z",
+    "vocab": [
+      "allowance: 용돈, 허용량",
+      "chromatic: 반음계의",
+      "ingredient: 재료",
+      "parkour: 파쿠르",
+      "transition: 전환"
+    ],
+    "sentences": [
+      "My English still isn't at the level I want.",
+      "The pain disappeared in an instant.",
+      "On its own, arginine has no taste or smell."
+    ],
+    "counts": {
+      "vocabPool": 3151,
+      "sentencePool": 722
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-11-29)\n\n[오늘의 단어]\n- allowance: 용돈, 허용량\n- chromatic: 반음계의\n- ingredient: 재료\n- parkour: 파쿠르\n- transition: 전환\n\n[오늘의 문장]\n- My English still isn't at the level I want.\n- The pain disappeared in an instant.\n- On its own, arginine has no taste or smell.\n"
+}
