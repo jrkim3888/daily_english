@@ -1,5 +1,8 @@
 # ✍ 외울 문장 정리
 
+- I had always found the sound of the classical guitar so beautiful and appealing.
+- After that long, you must be a seasoned pro.
+
 - It's been gaining popularity through social media.
 - Pickleball combines elements of tennis, badminton, and table tennis.
 

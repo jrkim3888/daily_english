@@ -1,6 +1,13 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- strum: 치다
+- appealing: 매력적인
+- pounding: 쿵쿵 두두리는
+- applaud: 박수를 치다
+- occasion: 때
+
 - physically: 신체적으로
 - demending: 부담이 큰, 힘든
 
@@ -3150,6 +3157,9 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- seasoned pro: 숙련된 전문가
+
 - gain popularity: 인기를 얻다
 - combine elements of: ~의 요소를 모으다
 
