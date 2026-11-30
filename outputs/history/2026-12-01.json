@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "archivedAt": "2026-11-30T23:30:00.539989Z",
+  "today_study": {
+    "date": "2026-12-01",
+    "generatedAt": "2026-11-30T23:30:00.103812Z",
+    "vocab": [
+      "neglect: 방치하다, 도외시키다",
+      "facility: 시설, 기능",
+      "flavor: 맛, 풍미",
+      "self-published: 자가 출판의",
+      "mock: 놀리다, 가짜의, 모의고사"
+    ],
+    "sentences": [
+      "It has a savory flavor.",
+      "Despite its terrible stench, many people love it for its unique flavor.",
+      "I have to look up words in the dictionary as I read."
+    ],
+    "counts": {
+      "vocabPool": 3157,
+      "sentencePool": 724
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-01)\n\n[오늘의 단어]\n- neglect: 방치하다, 도외시키다\n- facility: 시설, 기능\n- flavor: 맛, 풍미\n- self-published: 자가 출판의\n- mock: 놀리다, 가짜의, 모의고사\n\n[오늘의 문장]\n- It has a savory flavor.\n- Despite its terrible stench, many people love it for its unique flavor.\n- I have to look up words in the dictionary as I read.\n"
+}
