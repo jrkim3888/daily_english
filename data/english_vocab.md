@@ -1,6 +1,8 @@
 # 📘 영어 단어 정리
 
 ## Words
+- deceased: 사망한
+- dearly: 대단히, 몹시
 
 - strum: 치다
 - appealing: 매력적인
@@ -2859,6 +2861,7 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+- take after: ~을 닮다
 
 - look into: ~을 조사하다
 
@@ -3157,6 +3160,8 @@
 - put ~ off: 미루다
 
 ## Idioms
+- words of wisdom: 덕담
+- family relationship certificate: 가족관계 증명서
 
 - seasoned pro: 숙련된 전문가
 

@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- The dream was so vivid like it happened just a few days ago.
+- You really take after your dad.
+- I've often heard that I look just like him .
+
 - I had always found the sound of the classical guitar so beautiful and appealing.
 - After that long, you must be a seasoned pro.
 

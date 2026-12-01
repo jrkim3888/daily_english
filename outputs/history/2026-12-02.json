@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "archivedAt": "2026-12-01T23:30:01.341233Z",
+  "today_study": {
+    "date": "2026-12-02",
+    "generatedAt": "2026-12-01T23:30:00.123918Z",
+    "vocab": [
+      "district office: 구청",
+      "acuity: 명민한, 예리함",
+      "liquor: 술, 독주",
+      "intricate: 복잡한",
+      "sharp: 날카로운, 정각"
+    ],
+    "sentences": [
+      "The moment it hit 6:05, an employee shut down the liquor section.",
+      "We might have to head out at a moment's notice.",
+      "When her birthday comes around, I will definitely treat her to a great meal."
+    ],
+    "counts": {
+      "vocabPool": 3157,
+      "sentencePool": 724
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-02",
+    "title": "EBS 라디오 입이 트이는 영어 - 11.26 Missing My Father",
+    "link": "https://blog.naver.com/witjung/224500713725?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Wed, 02 Dec 2026 07:47:27 +0900",
+    "vocab": "words of wisdom: 덕담\ndeceased: 사망한\nfamily relationship certificate: 가족관계 증명서\noccasionally: 가끔\nvivid: 생생한\ndearly: 대단히, 몹시\ntake after: ~을 닮다",
+    "sentences": "The dream was so vivid like it happened just a few days ago.\nYou really take after your dad.\nI've often heard that I look just like him ."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-02",
+      "title": "EBS 라디오 입이 트이는 영어 - 11.26 Missing My Father",
+      "link": "https://blog.naver.com/witjung/224500713725?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Wed, 02 Dec 2026 07:47:27 +0900",
+      "vocab": "words of wisdom: 덕담\ndeceased: 사망한\nfamily relationship certificate: 가족관계 증명서\noccasionally: 가끔\nvivid: 생생한\ndearly: 대단히, 몹시\ntake after: ~을 닮다",
+      "sentences": "The dream was so vivid like it happened just a few days ago.\nYou really take after your dad.\nI've often heard that I look just like him ."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-02)\n\n[오늘의 단어]\n- words of wisdom: 덕담\n- deceased: 사망한\n- family relationship certificate: 가족관계 증명서\n- occasionally: 가끔\n- vivid: 생생한\n- dearly: 대단히, 몹시\n- take after: ~을 닮다\n- district office: 구청\n- acuity: 명민한, 예리함\n- liquor: 술, 독주\n- intricate: 복잡한\n- sharp: 날카로운, 정각\n\n[오늘의 문장]\n- The dream was so vivid like it happened just a few days ago.\n- You really take after your dad.\n- I've often heard that I look just like him .\n- The moment it hit 6:05, an employee shut down the liquor section.\n- We might have to head out at a moment's notice.\n- When her birthday comes around, I will definitely treat her to a great meal.\n"
+}
