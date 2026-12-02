@@ -1,6 +1,9 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- unmotivated: 이유가 없는, 동기가 없는, 무기력하게
+
 - deceased: 사망한
 - dearly: 대단히, 몹시
 
@@ -2861,6 +2864,9 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+
+- line up: 줄서다
+
 - take after: ~을 닮다
 
 - look into: ~을 조사하다
@@ -3160,6 +3166,10 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- have something lined up: ~을 준비해 두다
+- in a much more relaxed way: 훨씬 편ㅇ나한 마음으로
+
 - words of wisdom: 덕담
 - family relationship certificate: 가족관계 증명서
 

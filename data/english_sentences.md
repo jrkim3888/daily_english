@@ -1,5 +1,8 @@
 # ✍ 외울 문장 정리
 
+- I didn't want to waste my time feeling unmotivated and doing nothing.
+- I was able to focus in a much more relaxed way than when I was working.
+
 - The dream was so vivid like it happened just a few days ago.
 - You really take after your dad.
 - I've often heard that I look just like him .
