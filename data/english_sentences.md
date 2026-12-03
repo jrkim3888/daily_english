@@ -1,5 +1,8 @@
 # ✍ 외울 문장 정리
 
+- It feels like all of the week’s stress melts away.
+- Running is good not only for your physical health, but also for relieving mental stress.
+
 - I didn't want to waste my time feeling unmotivated and doing nothing.
 - I was able to focus in a much more relaxed way than when I was working.
 

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "archivedAt": "2026-12-03T23:30:01.317504Z",
+  "today_study": {
+    "date": "2026-12-04",
+    "generatedAt": "2026-12-03T23:30:00.114547Z",
+    "vocab": [
+      "mascot: 마스코트",
+      "admire: 존경하다, 칭찬하다, 감탄하며 바라보다",
+      "memorization: 암기",
+      "learn: 배우다, 알게되다",
+      "sibling: 형제자매"
+    ],
+    "sentences": [
+      "I wanted my 10-year-old daughter to learn to ski properly.",
+      "We thought we would give it a try for their sake even if it was hard.",
+      "We had recently found out we were expecting a baby."
+    ],
+    "counts": {
+      "vocabPool": 3166,
+      "sentencePool": 729
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-04",
+    "title": "EBS 라디오 입이 트이는 영어 - 11.30 Running Toward a Healthier Life",
+    "link": "https://blog.naver.com/witjung/224503503348?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Fri, 04 Dec 2026 07:34:37 +0900",
+    "vocab": "melt away: 녹아 없어지다\nherniated disc: 허리 디스크",
+    "sentences": "It feels like all of the week’s stress melts away.\nRunning is good not only for your physical health, but also for relieving mental stress."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-04",
+      "title": "EBS 라디오 입이 트이는 영어 - 11.30 Running Toward a Healthier Life",
+      "link": "https://blog.naver.com/witjung/224503503348?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Fri, 04 Dec 2026 07:34:37 +0900",
+      "vocab": "melt away: 녹아 없어지다\nherniated disc: 허리 디스크",
+      "sentences": "It feels like all of the week’s stress melts away.\nRunning is good not only for your physical health, but also for relieving mental stress."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-04)\n\n[오늘의 단어]\n- melt away: 녹아 없어지다\n- herniated disc: 허리 디스크\n- mascot: 마스코트\n- admire: 존경하다, 칭찬하다, 감탄하며 바라보다\n- memorization: 암기\n- learn: 배우다, 알게되다\n- sibling: 형제자매\n\n[오늘의 문장]\n- It feels like all of the week’s stress melts away.\n- Running is good not only for your physical health, but also for relieving mental stress.\n- I wanted my 10-year-old daughter to learn to ski properly.\n- We thought we would give it a try for their sake even if it was hard.\n- We had recently found out we were expecting a baby.\n"
+}

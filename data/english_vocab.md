@@ -2864,6 +2864,7 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+- melt away: 녹아 없어지다
 
 - line up: 줄서다
 
@@ -3166,6 +3167,7 @@
 - put ~ off: 미루다
 
 ## Idioms
+- herniated disc: 허리 디스크
 
 - have something lined up: ~을 준비해 두다
 - in a much more relaxed way: 훨씬 편ㅇ나한 마음으로
