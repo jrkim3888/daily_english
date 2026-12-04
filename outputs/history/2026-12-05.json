@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "archivedAt": "2026-12-04T23:30:00.560621Z",
+  "today_study": {
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-04T23:30:00.107175Z",
+    "vocab": [
+      "conceive: 임신하다",
+      "secure: 얻어내다, 획득하가, 고정시키다",
+      "sliver: 조각",
+      "compete: 경쟁하다, 겨루다",
+      "retiree: 은퇴자"
+    ],
+    "sentences": [
+      "I didn't think much of it.",
+      "Most classes are free of charge, so anyone can easily participate.",
+      "It's easy to carry around."
+    ],
+    "counts": {
+      "vocabPool": 3168,
+      "sentencePool": 731
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-05)\n\n[오늘의 단어]\n- conceive: 임신하다\n- secure: 얻어내다, 획득하가, 고정시키다\n- sliver: 조각\n- compete: 경쟁하다, 겨루다\n- retiree: 은퇴자\n\n[오늘의 문장]\n- I didn't think much of it.\n- Most classes are free of charge, so anyone can easily participate.\n- It's easy to carry around.\n"
+}
