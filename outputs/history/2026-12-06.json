@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "archivedAt": "2026-12-05T23:30:00.574896Z",
+  "today_study": {
+    "date": "2026-12-06",
+    "generatedAt": "2026-12-05T23:30:00.114239Z",
+    "vocab": [
+      "sincere: 진실된, 진심의",
+      "foreseeing: 선견지명 있는",
+      "at ease: 마음이 편안한",
+      "tendency: 성향, 기질, 동향",
+      "resist: 저항하다, 참다"
+    ],
+    "sentences": [
+      "I feel at ease.",
+      "Playing the piano really puts my mind at ease.",
+      "I am what you would call a detailer, someone who is really into washing their car."
+    ],
+    "counts": {
+      "vocabPool": 3168,
+      "sentencePool": 731
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-06)\n\n[오늘의 단어]\n- sincere: 진실된, 진심의\n- foreseeing: 선견지명 있는\n- at ease: 마음이 편안한\n- tendency: 성향, 기질, 동향\n- resist: 저항하다, 참다\n\n[오늘의 문장]\n- I feel at ease.\n- Playing the piano really puts my mind at ease.\n- I am what you would call a detailer, someone who is really into washing their car.\n"
+}
