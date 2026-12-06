@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "archivedAt": "2026-12-06T23:30:00.566057Z",
+  "today_study": {
+    "date": "2026-12-07",
+    "generatedAt": "2026-12-06T23:30:00.107162Z",
+    "vocab": [
+      "blurred: 흐릿한, 희미한, 모호한",
+      "demanding: 힘든, 부담이 큰, 요구가 많은",
+      "reception: 접수처, 연회",
+      "endure: 견디다, 지속되다",
+      "burnout: 극도의 피로"
+    ],
+    "sentences": [
+      "She already has a demanding job as a teacher.",
+      "About 70 percent of modern adults are said to experience burnout at some point.",
+      "As I have gotten older, the intense exercise has started to feel a bit too demanding."
+    ],
+    "counts": {
+      "vocabPool": 3168,
+      "sentencePool": 731
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-07)\n\n[오늘의 단어]\n- blurred: 흐릿한, 희미한, 모호한\n- demanding: 힘든, 부담이 큰, 요구가 많은\n- reception: 접수처, 연회\n- endure: 견디다, 지속되다\n- burnout: 극도의 피로\n\n[오늘의 문장]\n- She already has a demanding job as a teacher.\n- About 70 percent of modern adults are said to experience burnout at some point.\n- As I have gotten older, the intense exercise has started to feel a bit too demanding.\n"
+}
