@@ -1,5 +1,8 @@
 # ✍ 외울 문장 정리
 
+- I really like using up whatever ingredients I have left in the fridge.
+- I plan out our meals for the week in my head.
+
 - It feels like all of the week’s stress melts away.
 - Running is good not only for your physical health, but also for relieving mental stress.
 

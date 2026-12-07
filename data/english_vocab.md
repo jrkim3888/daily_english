@@ -2864,6 +2864,10 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+
+- use up: ~을 다 써버리다
+- plan out: 계획을 세우다
+
 - melt away: 녹아 없어지다
 
 - line up: 줄서다
@@ -3167,6 +3171,10 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- eat down the fridge: 냉장고 파먹기
+- glass noodles: 당면
+
 - herniated disc: 허리 디스크
 
 - have something lined up: ~을 준비해 두다
