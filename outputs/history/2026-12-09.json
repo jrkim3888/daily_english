@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "archivedAt": "2026-12-08T23:30:01.318127Z",
+  "today_study": {
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-08T23:30:00.105950Z",
+    "vocab": [
+      "hesitant: 주저하는, 망설이는",
+      "vaccination: 예방접종",
+      "slim: 날씬한, 얇은",
+      "barefoot: 맨발의",
+      "feel guilty: 양심에 찔리다"
+    ],
+    "sentences": [
+      "She has a slim build.",
+      "Right after a restaurant is featured on TV, it gets so crowded that it is hard to score a table.",
+      "You have to pay attention to the color."
+    ],
+    "counts": {
+      "vocabPool": 3172,
+      "sentencePool": 733
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-09",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.2 Three Cold Days, Four Warm Day",
+    "link": "https://blog.naver.com/witjung/224509404250?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Wed, 09 Dec 2026 07:54:52 +0900",
+    "vocab": "counselor: 상담가\nscolded: 야단맞다\nin tears: 울면서\nmood: 기분\nhang in there: 버티다, 견뎌내다",
+    "sentences": "It will require a lot of energy both physically and mentally.\nShe comes home in tears.\nHer mood swings every day."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-09",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.2 Three Cold Days, Four Warm Day",
+      "link": "https://blog.naver.com/witjung/224509404250?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Wed, 09 Dec 2026 07:54:52 +0900",
+      "vocab": "counselor: 상담가\nscolded: 야단맞다\nin tears: 울면서\nmood: 기분\nhang in there: 버티다, 견뎌내다",
+      "sentences": "It will require a lot of energy both physically and mentally.\nShe comes home in tears.\nHer mood swings every day."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-09)\n\n[오늘의 단어]\n- counselor: 상담가\n- scolded: 야단맞다\n- in tears: 울면서\n- mood: 기분\n- hang in there: 버티다, 견뎌내다\n- hesitant: 주저하는, 망설이는\n- vaccination: 예방접종\n- slim: 날씬한, 얇은\n- barefoot: 맨발의\n- feel guilty: 양심에 찔리다\n\n[오늘의 문장]\n- It will require a lot of energy both physically and mentally.\n- She comes home in tears.\n- Her mood swings every day.\n- She has a slim build.\n- Right after a restaurant is featured on TV, it gets so crowded that it is hard to score a table.\n- You have to pay attention to the color.\n"
+}

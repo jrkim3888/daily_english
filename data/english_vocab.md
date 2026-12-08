@@ -1,6 +1,9 @@
 # 📘 영어 단어 정리
 
 ## Words
+- counselor: 상담가
+- scolded: 야단맞다
+- mood: 기분
 
 - unmotivated: 이유가 없는, 동기가 없는, 무기력하게
 
@@ -3171,6 +3174,8 @@
 - put ~ off: 미루다
 
 ## Idioms
+- in tears: 울면서
+- hang in there: 버티다, 견뎌내다
 
 - eat down the fridge: 냉장고 파먹기
 - glass noodles: 당면

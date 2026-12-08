@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- It will require a lot of energy both physically and mentally.
+- She comes home in tears.
+- Her mood swings every day.
+
 - I really like using up whatever ingredients I have left in the fridge.
 - I plan out our meals for the week in my head.
 
