@@ -1,6 +1,11 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- passion: 열정
+- directions: 길 안내
+- flustered: 당황하는
+
 - counselor: 상담가
 - scolded: 야단맞다
 - mood: 기분
@@ -2867,6 +2872,8 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+- stay in: 나가지 않다
+- strike up: ~하기 시작하다
 
 - use up: ~을 다 써버리다
 - plan out: 계획을 세우다

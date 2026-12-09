@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- I still have a passion for learning.
+- I don't feel intimidated when a foreigner talks to me.
+- A lot of people ask for directions.
+
 - It will require a lot of energy both physically and mentally.
 - She comes home in tears.
 - Her mood swings every day.
