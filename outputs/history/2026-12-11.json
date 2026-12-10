@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "archivedAt": "2026-12-10T23:30:01.528386Z",
+  "today_study": {
+    "date": "2026-12-11",
+    "generatedAt": "2026-12-10T23:30:00.124538Z",
+    "vocab": [
+      "like-minded: 생각이 비슷한, 마음이 맞는",
+      "sophomore: 2학년생",
+      "spinach: 시금치",
+      "unveil: 덮개를 벗기다, 발표하다",
+      "beg: 애원하다, 구걸하다"
+    ],
+    "sentences": [
+      "The weather was sunny with a gentle breeze.",
+      "I was just as excited as if it were my first time.",
+      "It really made me realize how much time has passed."
+    ],
+    "counts": {
+      "vocabPool": 3182,
+      "sentencePool": 739
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-11",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.4 The Concert Worth the Wait",
+    "link": "https://blog.naver.com/witjung/224511982238?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Fri, 11 Dec 2026 07:29:13 +0900",
+    "vocab": "miss out on something: ~할 기회를 놓치다\nscore a ticket: 어렵게 표를 구하다\nfrom the moment: ~한 순간부터\nlimit: 제한",
+    "sentences": "All the waiting had been worth it.\nI missed out on tickets the first time, but I didn’t give up.\nWhen it comes to loving something, there’s no age limit."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-11",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.4 The Concert Worth the Wait",
+      "link": "https://blog.naver.com/witjung/224511982238?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Fri, 11 Dec 2026 07:29:13 +0900",
+      "vocab": "miss out on something: ~할 기회를 놓치다\nscore a ticket: 어렵게 표를 구하다\nfrom the moment: ~한 순간부터\nlimit: 제한",
+      "sentences": "All the waiting had been worth it.\nI missed out on tickets the first time, but I didn’t give up.\nWhen it comes to loving something, there’s no age limit."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-11)\n\n[오늘의 단어]\n- miss out on something: ~할 기회를 놓치다\n- score a ticket: 어렵게 표를 구하다\n- from the moment: ~한 순간부터\n- limit: 제한\n- like-minded: 생각이 비슷한, 마음이 맞는\n- sophomore: 2학년생\n- spinach: 시금치\n- unveil: 덮개를 벗기다, 발표하다\n- beg: 애원하다, 구걸하다\n\n[오늘의 문장]\n- All the waiting had been worth it.\n- I missed out on tickets the first time, but I didn’t give up.\n- When it comes to loving something, there’s no age limit.\n- The weather was sunny with a gentle breeze.\n- I was just as excited as if it were my first time.\n- It really made me realize how much time has passed.\n"
+}

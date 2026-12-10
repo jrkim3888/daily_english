@@ -1,6 +1,7 @@
 # 📘 영어 단어 정리
 
 ## Words
+- limit: 제한
 
 - passion: 열정
 - directions: 길 안내
@@ -3181,6 +3182,11 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- miss out on something: ~할 기회를 놓치다
+- score a ticket: 어렵게 표를 구하다
+- from the moment: ~한 순간부터
+
 - in tears: 울면서
 - hang in there: 버티다, 견뎌내다
 

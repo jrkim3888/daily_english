@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- All the waiting had been worth it.
+- I missed out on tickets the first time, but I didn’t give up.
+- When it comes to loving something, there’s no age limit.
+
 - I still have a passion for learning.
 - I don't feel intimidated when a foreigner talks to me.
 - A lot of people ask for directions.
