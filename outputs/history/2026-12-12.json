@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "archivedAt": "2026-12-11T23:30:00.724038Z",
+  "today_study": {
+    "date": "2026-12-12",
+    "generatedAt": "2026-12-11T23:30:00.128819Z",
+    "vocab": [
+      "bells and whistles: 추가로 덧붙여진 것들",
+      "urgently:  긴급하게, 다급하게",
+      "eyelash: 속눈썹",
+      "pledge: 약속, 약속하다",
+      "indirect: 간접적인, 우회하는"
+    ],
+    "sentences": [
+      "I would just buy a simple esspresso maker without all the bells and whistles.",
+      "I had become a real enthusiast.",
+      "I have developed an eye for knowing whether a post is genuine or sponsored."
+    ],
+    "counts": {
+      "vocabPool": 3186,
+      "sentencePool": 742
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-12)\n\n[오늘의 단어]\n- bells and whistles: 추가로 덧붙여진 것들\n- urgently:  긴급하게, 다급하게\n- eyelash: 속눈썹\n- pledge: 약속, 약속하다\n- indirect: 간접적인, 우회하는\n\n[오늘의 문장]\n- I would just buy a simple esspresso maker without all the bells and whistles.\n- I had become a real enthusiast.\n- I have developed an eye for knowing whether a post is genuine or sponsored.\n"
+}
