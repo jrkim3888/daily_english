@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- All last year he said school was like hell.
+- It must have been hard to adjust.
+- I guess his homeroom teacher has been really great with him.
+
 - All the waiting had been worth it.
 - I missed out on tickets the first time, but I didn’t give up.
 - When it comes to loving something, there’s no age limit.

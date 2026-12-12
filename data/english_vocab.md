@@ -3182,6 +3182,8 @@
 - put ~ off: 미루다
 
 ## Idioms
+- all last year: 작년 내내
+- be really great with ~: ~에게 잘해주다
 
 - miss out on something: ~할 기회를 놓치다
 - score a ticket: 어렵게 표를 구하다
