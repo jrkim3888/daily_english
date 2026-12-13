@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "archivedAt": "2026-12-13T23:30:01.419008Z",
+  "today_study": {
+    "date": "2026-12-14",
+    "generatedAt": "2026-12-13T23:30:00.160449Z",
+    "vocab": [
+      "urge: 충고하다, 권고하다, 욕구",
+      "mingle: 어우러지다, 어울리다",
+      "rage: 격렬한, 맹렬히 계속되다, 매우 인기있는",
+      "workout: 운동",
+      "gentle: 온화한, 부드러운, 조용한, 가벼운, 부드럽게 하다"
+    ],
+    "sentences": [
+      "Matcha lattes are all the rage these days.",
+      "Give it a gentle squeeze.",
+      "The weather was sunny with a gentle breeze."
+    ],
+    "counts": {
+      "vocabPool": 3188,
+      "sentencePool": 745
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-14",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.8 Kind Strangers in Singapore",
+    "link": "https://blog.naver.com/witjung/224515117751?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Mon, 14 Dec 2026 07:36:27 +0900",
+    "vocab": "ambulance: 응급차\nmedication: 약\nmedicine: 의학\ninhaled: 들이마시다\npainkiller: 진통제\nintense: 극심한\nparamedics: 구급대원\nmake it home: 집으로 돌아가다\non a scale of 1 to 10: 1 부터 10의 척도로",
+    "sentences": "I was able to make it home safely.\nOn a scale of one to ten how bad is the pain?"
+  },
+  "deltas": [
+    {
+      "date": "2026-12-14",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.8 Kind Strangers in Singapore",
+      "link": "https://blog.naver.com/witjung/224515117751?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Mon, 14 Dec 2026 07:36:27 +0900",
+      "vocab": "ambulance: 응급차\nmedication: 약\nmedicine: 의학\ninhaled: 들이마시다\npainkiller: 진통제\nintense: 극심한\nparamedics: 구급대원\nmake it home: 집으로 돌아가다\non a scale of 1 to 10: 1 부터 10의 척도로",
+      "sentences": "I was able to make it home safely.\nOn a scale of one to ten how bad is the pain?"
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-14)\n\n[오늘의 단어]\n- ambulance: 응급차\n- medication: 약\n- medicine: 의학\n- inhaled: 들이마시다\n- painkiller: 진통제\n- intense: 극심한\n- paramedics: 구급대원\n- make it home: 집으로 돌아가다\n- on a scale of 1 to 10: 1 부터 10의 척도로\n- urge: 충고하다, 권고하다, 욕구\n- mingle: 어우러지다, 어울리다\n- rage: 격렬한, 맹렬히 계속되다, 매우 인기있는\n- workout: 운동\n- gentle: 온화한, 부드러운, 조용한, 가벼운, 부드럽게 하다\n\n[오늘의 문장]\n- I was able to make it home safely.\n- On a scale of one to ten how bad is the pain?\n- Matcha lattes are all the rage these days.\n- Give it a gentle squeeze.\n- The weather was sunny with a gentle breeze.\n"
+}

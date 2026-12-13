@@ -1,6 +1,15 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- ambulance: 응급차
+- medication: 약
+- medicine: 의학
+- inhaled: 들이마시다
+- painkiller: 진통제
+- intense: 극심한
+- paramedics: 구급대원
+
 - limit: 제한
 
 - passion: 열정
@@ -3182,6 +3191,10 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- make it home: 집으로 돌아가다
+- on a scale of 1 to 10: 1 부터 10의 척도로
+
 - all last year: 작년 내내
 - be really great with ~: ~에게 잘해주다
 

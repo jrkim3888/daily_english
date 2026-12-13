@@ -1,5 +1,8 @@
 # ✍ 외울 문장 정리
 
+- I was able to make it home safely.
+- On a scale of one to ten how bad is the pain?
+
 - All last year he said school was like hell.
 - It must have been hard to adjust.
 - I guess his homeroom teacher has been really great with him.
