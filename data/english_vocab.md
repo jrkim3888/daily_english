@@ -3191,6 +3191,10 @@
 - put ~ off: 미루다
 
 ## Idioms
+- off the coast: 앞바다의
+- get to see: 보게되다
+- stick to: 굳게 지키다
+- all of a sudden: 갑자기
 
 - make it home: 집으로 돌아가다
 - on a scale of 1 to 10: 1 부터 10의 척도로

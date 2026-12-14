@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15",
+  "archivedAt": "2026-12-14T23:30:01.409216Z",
+  "today_study": {
+    "date": "2026-12-15",
+    "generatedAt": "2026-12-14T23:30:00.148351Z",
+    "vocab": [
+      "trekking: 트레킹, 산악 도보 여행",
+      "seasick: 뱃멀리",
+      "earn: 벌다, 얻다",
+      "funk: 펑크, 두려움, 걱정, 피하다",
+      "be really great with ~: ~에게 잘해주다"
+    ],
+    "sentences": [
+      "A lot of people got seasick.",
+      "You look like you're in a good mood these days.",
+      "I guess it runs in the family."
+    ],
+    "counts": {
+      "vocabPool": 3197,
+      "sentencePool": 747
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-15",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.9 Waiting for My Own Shark",
+    "link": "https://blog.naver.com/witjung/224516539078?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Tue, 15 Dec 2026 07:36:41 +0900",
+    "vocab": "off the coast: 앞바다의\nget to see: 보게되다\ntrait: 특성\nstick to: 굳게 지키다\nall of a sudden: 갑자기",
+    "sentences": "It was really lucky that everyone got to see a shark like that.\nThese people all think positively and stick to their routines.\nWhy are you so motivated all of a sudden?"
+  },
+  "deltas": [
+    {
+      "date": "2026-12-15",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.9 Waiting for My Own Shark",
+      "link": "https://blog.naver.com/witjung/224516539078?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Tue, 15 Dec 2026 07:36:41 +0900",
+      "vocab": "off the coast: 앞바다의\nget to see: 보게되다\ntrait: 특성\nstick to: 굳게 지키다\nall of a sudden: 갑자기",
+      "sentences": "It was really lucky that everyone got to see a shark like that.\nThese people all think positively and stick to their routines.\nWhy are you so motivated all of a sudden?"
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-15)\n\n[오늘의 단어]\n- off the coast: 앞바다의\n- get to see: 보게되다\n- trait: 특성\n- stick to: 굳게 지키다\n- all of a sudden: 갑자기\n- trekking: 트레킹, 산악 도보 여행\n- seasick: 뱃멀리\n- earn: 벌다, 얻다\n- funk: 펑크, 두려움, 걱정, 피하다\n- be really great with ~: ~에게 잘해주다\n\n[오늘의 문장]\n- It was really lucky that everyone got to see a shark like that.\n- These people all think positively and stick to their routines.\n- Why are you so motivated all of a sudden?\n- A lot of people got seasick.\n- You look like you're in a good mood these days.\n- I guess it runs in the family.\n"
+}

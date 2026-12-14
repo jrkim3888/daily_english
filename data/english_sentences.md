@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- It was really lucky that everyone got to see a shark like that.
+- These people all think positively and stick to their routines.
+- Why are you so motivated all of a sudden?
+
 - I was able to make it home safely.
 - On a scale of one to ten how bad is the pain?
 
