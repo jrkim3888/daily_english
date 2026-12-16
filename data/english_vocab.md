@@ -1,6 +1,10 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- niece: 조카
+- suggestion: 추천
+
 - adjusting: 조정, 적응
 
 - ambulance: 응급차
@@ -2883,6 +2887,7 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+- come up with: 제시하다, ~을 구상하다
 
 - look something up: 찾아보다
 - get by: 그럭저럭 살아 나가다
@@ -3196,6 +3201,7 @@
 - put ~ off: 미루다
 
 ## Idioms
+- place an order with: 주문을 넣다
 
 - at a loss: 모르는
 - a long way to: ~까지 먼 거리

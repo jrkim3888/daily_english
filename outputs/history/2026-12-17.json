@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-17",
+  "archivedAt": "2026-12-16T23:30:02.102940Z",
+  "today_study": {
+    "date": "2026-12-17",
+    "generatedAt": "2026-12-16T23:30:00.596565Z",
+    "vocab": [
+      "spine: 척추, 등뼈",
+      "crack ~ up: ~을 몹시 웃기다",
+      "mindful: ~을 염두에 두는, ~에 유념하는",
+      "daunting: 벅찬, 주눅이 들게 하는",
+      "metal: 금속"
+    ],
+    "sentences": [
+      "I've become more mindful about what I eat.",
+      "Matcha lattes are everywhere these days.",
+      "It keeps for about a month."
+    ],
+    "counts": {
+      "vocabPool": 3206,
+      "sentencePool": 754
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-17",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.11 A One-of-a-Kind Lettering Cake",
+    "link": "https://blog.naver.com/witjung/224519745542?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Thu, 17 Dec 2026 07:38:03 +0900",
+    "vocab": "niece: 조카\nplace an order with: 주문을 넣다\ncome up with: 제시하다, ~을 구상하다\nsuggestion: 추천",
+    "sentences": "I placed an order with them again.\nYou can use AI to come up with a design yourself."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-17",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.11 A One-of-a-Kind Lettering Cake",
+      "link": "https://blog.naver.com/witjung/224519745542?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Thu, 17 Dec 2026 07:38:03 +0900",
+      "vocab": "niece: 조카\nplace an order with: 주문을 넣다\ncome up with: 제시하다, ~을 구상하다\nsuggestion: 추천",
+      "sentences": "I placed an order with them again.\nYou can use AI to come up with a design yourself."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-17)\n\n[오늘의 단어]\n- niece: 조카\n- place an order with: 주문을 넣다\n- come up with: 제시하다, ~을 구상하다\n- suggestion: 추천\n- spine: 척추, 등뼈\n- crack ~ up: ~을 몹시 웃기다\n- mindful: ~을 염두에 두는, ~에 유념하는\n- daunting: 벅찬, 주눅이 들게 하는\n- metal: 금속\n\n[오늘의 문장]\n- I placed an order with them again.\n- You can use AI to come up with a design yourself.\n- I've become more mindful about what I eat.\n- Matcha lattes are everywhere these days.\n- It keeps for about a month.\n"
+}

@@ -1,5 +1,8 @@
 # ✍ 외울 문장 정리
 
+- I placed an order with them again.
+- You can use AI to come up with a design yourself.
+
 - I looked it up in the book.
 - I had a hard time adjusting.
 - I couldn't even imagine doing that in the past.
