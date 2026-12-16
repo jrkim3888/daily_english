@@ -1,6 +1,7 @@
 # 📘 영어 단어 정리
 
 ## Words
+- adjusting: 조정, 적응
 
 - ambulance: 응급차
 - medication: 약
@@ -2882,6 +2883,10 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+
+- look something up: 찾아보다
+- get by: 그럭저럭 살아 나가다
+
 - stay in: 나가지 않다
 - strike up: ~하기 시작하다
 
@@ -3191,6 +3196,10 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- at a loss: 모르는
+- a long way to: ~까지 먼 거리
+
 - off the coast: 앞바다의
 - get to see: 보게되다
 - stick to: 굳게 지키다

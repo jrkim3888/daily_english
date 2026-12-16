@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-16",
+  "archivedAt": "2026-12-16T00:48:37.632306Z",
+  "today_study": {
+    "date": "2026-12-16",
+    "generatedAt": "2026-12-16T00:48:35.704779Z",
+    "vocab": [
+      "sensitivity: 세심함, 감성",
+      "eco-friendly: 친환경적인",
+      "exposed: 드러내다, 노출시키다",
+      "constantly: 꾸준히",
+      "think of: 문뜩 생각하다"
+    ],
+    "sentences": [
+      "I tried everything I could think of including phone lessons, video lessons, and YouTube videos.",
+      "I follow my own three-step routine every day",
+      "I had stayed away from books all my life."
+    ],
+    "counts": {
+      "vocabPool": 3201,
+      "sentencePool": 750
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-16",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.10 How a Radio Show Changed My Life",
+    "link": "https://blog.naver.com/witjung/224518350185?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Wed, 16 Dec 2026 07:49:13 +0900",
+    "vocab": "at a loss: 모르는\nlook something up: 찾아보다\nmultinational: 다국적의\nadjusting: 조정, 적응\nget by: 그럭저럭 살아 나가다\na long way to: ~까지 먼 거리",
+    "sentences": "I looked it up in the book.\nI had a hard time adjusting.\nI couldn't even imagine doing that in the past.\nI still have a long way to go, but I'm getting by."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-16",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.10 How a Radio Show Changed My Life",
+      "link": "https://blog.naver.com/witjung/224518350185?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Wed, 16 Dec 2026 07:49:13 +0900",
+      "vocab": "at a loss: 모르는\nlook something up: 찾아보다\nmultinational: 다국적의\nadjusting: 조정, 적응\nget by: 그럭저럭 살아 나가다\na long way to: ~까지 먼 거리",
+      "sentences": "I looked it up in the book.\nI had a hard time adjusting.\nI couldn't even imagine doing that in the past.\nI still have a long way to go, but I'm getting by."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-16)\n\n[오늘의 단어]\n- at a loss: 모르는\n- look something up: 찾아보다\n- multinational: 다국적의\n- adjusting: 조정, 적응\n- get by: 그럭저럭 살아 나가다\n- a long way to: ~까지 먼 거리\n- sensitivity: 세심함, 감성\n- eco-friendly: 친환경적인\n- exposed: 드러내다, 노출시키다\n- constantly: 꾸준히\n- think of: 문뜩 생각하다\n\n[오늘의 문장]\n- I looked it up in the book.\n- I had a hard time adjusting.\n- I couldn't even imagine doing that in the past.\n- I still have a long way to go, but I'm getting by.\n- I tried everything I could think of including phone lessons, video lessons, and YouTube videos.\n- I follow my own three-step routine every day\n- I had stayed away from books all my life.\n"
+}

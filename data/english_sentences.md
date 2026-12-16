@@ -1,5 +1,10 @@
 # ✍ 외울 문장 정리
 
+- I looked it up in the book.
+- I had a hard time adjusting.
+- I couldn't even imagine doing that in the past.
+- I still have a long way to go, but I'm getting by.
+
 - It was really lucky that everyone got to see a shark like that.
 - These people all think positively and stick to their routines.
 - Why are you so motivated all of a sudden?
