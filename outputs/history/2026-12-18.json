@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "archivedAt": "2026-12-17T23:30:00.651736Z",
+  "today_study": {
+    "date": "2026-12-18",
+    "generatedAt": "2026-12-17T23:30:00.177271Z",
+    "vocab": [
+      "exhausted: 기진맥진한, 탈진한, 고갈된",
+      "continuously: 계속적으로",
+      "frugally: 검소하게",
+      "eyelash: 속눈썹",
+      "fraudulent: 사기를 치는"
+    ],
+    "sentences": [
+      "Stay away from electronic devices when you are exhausted.",
+      "I should have kept my cool but it's not easy.",
+      "After giving it a lot of thought, we decided."
+    ],
+    "counts": {
+      "vocabPool": 3210,
+      "sentencePool": 756
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-18)\n\n[오늘의 단어]\n- exhausted: 기진맥진한, 탈진한, 고갈된\n- continuously: 계속적으로\n- frugally: 검소하게\n- eyelash: 속눈썹\n- fraudulent: 사기를 치는\n\n[오늘의 문장]\n- Stay away from electronic devices when you are exhausted.\n- I should have kept my cool but it's not easy.\n- After giving it a lot of thought, we decided.\n"
+}
