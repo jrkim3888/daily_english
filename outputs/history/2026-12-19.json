@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-19",
+  "archivedAt": "2026-12-18T23:30:01.862055Z",
+  "today_study": {
+    "date": "2026-12-19",
+    "generatedAt": "2026-12-18T23:30:01.064875Z",
+    "vocab": [
+      "criticize: 비평하다",
+      "meme: 밈",
+      "rich in: ~이 풍부한",
+      "chew: 씹다",
+      "escape: 벗어나다"
+    ],
+    "sentences": [
+      "I feel like I'm rich in spirit",
+      "I always dreamed of having a place of my own.",
+      "We chose to live apart instead."
+    ],
+    "counts": {
+      "vocabPool": 3210,
+      "sentencePool": 756
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-19)\n\n[오늘의 단어]\n- criticize: 비평하다\n- meme: 밈\n- rich in: ~이 풍부한\n- chew: 씹다\n- escape: 벗어나다\n\n[오늘의 문장]\n- I feel like I'm rich in spirit\n- I always dreamed of having a place of my own.\n- We chose to live apart instead.\n"
+}
