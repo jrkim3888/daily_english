@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-20",
+  "archivedAt": "2026-12-19T23:30:00.696544Z",
+  "today_study": {
+    "date": "2026-12-20",
+    "generatedAt": "2026-12-19T23:30:00.306402Z",
+    "vocab": [
+      "rinse: 헹구다, 가볍게 씻다",
+      "audit: 회계 감사, 감사",
+      "exemplified: 전형적인 예가 되다, 예를 들다",
+      "occupancy: 사용",
+      "vet: 수의사, 동물병원"
+    ],
+    "sentences": [
+      "I feel more lighthearted as I start the day.",
+      "My son was at the wheel.",
+      "I did exactly as he said."
+    ],
+    "counts": {
+      "vocabPool": 3210,
+      "sentencePool": 756
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-20)\n\n[오늘의 단어]\n- rinse: 헹구다, 가볍게 씻다\n- audit: 회계 감사, 감사\n- exemplified: 전형적인 예가 되다, 예를 들다\n- occupancy: 사용\n- vet: 수의사, 동물병원\n\n[오늘의 문장]\n- I feel more lighthearted as I start the day.\n- My son was at the wheel.\n- I did exactly as he said.\n"
+}
