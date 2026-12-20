@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "archivedAt": "2026-12-20T23:30:00.690871Z",
+  "today_study": {
+    "date": "2026-12-21",
+    "generatedAt": "2026-12-20T23:30:00.312537Z",
+    "vocab": [
+      "fluently: 유창하게, 완만하게",
+      "accomplishment: 업적, 공적, 재주, 완수",
+      "keep ~ down: 억제하다, 토하지 않다",
+      "checkup: 건강 검진",
+      "criticism: 비판"
+    ],
+    "sentences": [
+      "I went in for a checkup this winter before last.",
+      "It really hit me.",
+      "I took up skiing, a winter sport."
+    ],
+    "counts": {
+      "vocabPool": 3210,
+      "sentencePool": 756
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-21)\n\n[오늘의 단어]\n- fluently: 유창하게, 완만하게\n- accomplishment: 업적, 공적, 재주, 완수\n- keep ~ down: 억제하다, 토하지 않다\n- checkup: 건강 검진\n- criticism: 비판\n\n[오늘의 문장]\n- I went in for a checkup this winter before last.\n- It really hit me.\n- I took up skiing, a winter sport.\n"
+}
