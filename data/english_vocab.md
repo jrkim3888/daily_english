@@ -1,6 +1,9 @@
 # 📘 영어 단어 정리
 
 ## Words
+- adolescence: 청소년기
+- disappointment: 실망
+- hurtful: 서운한, 상처받은
 
 - in-laws: 시부모
 - fine: 벌금
@@ -2896,6 +2899,7 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+- hang out with: ~와 시간을 보내다
 
 - jot down: 적어두다
 
@@ -3213,6 +3217,9 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- part of me: 한편으로는
+
 - double park: 이중 주차
 - on slient: 무음으로
 

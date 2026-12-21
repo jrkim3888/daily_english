@@ -1,5 +1,8 @@
 # ✍ 외울 문장 정리
 
+- Part of me feels sad.
+- They are always busy hanging out with their friends.
+
 - We have no choice but to double park.
 - I keep my phone on silent.
 - Let's keep the sound on on our phones.

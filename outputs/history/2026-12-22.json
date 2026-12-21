@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-22",
+  "archivedAt": "2026-12-21T23:30:01.460864Z",
+  "today_study": {
+    "date": "2026-12-22",
+    "generatedAt": "2026-12-21T23:30:00.122997Z",
+    "vocab": [
+      "seaweed: 해초, 미역",
+      "levy: 추가 부담금, 부과하다",
+      "enthusiasm: 열정, 열의",
+      "drive: 운전하다, 차로",
+      "mourner: 문상객"
+    ],
+    "sentences": [
+      "It's about an hour's drive from my home.",
+      "During the drive, my nausea got so bad that we had to pull over.",
+      "Nothing beats them for quenching your thirst."
+    ],
+    "counts": {
+      "vocabPool": 3222,
+      "sentencePool": 762
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-22",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.16 Not Much Time Left Together",
+    "link": "https://blog.naver.com/witjung/224525989839?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Tue, 22 Dec 2026 07:35:07 +0900",
+    "vocab": "part of me: 한편으로는\nadolescence: 청소년기\ndisappointment: 실망\nhang out with: ~와 시간을 보내다\nhurtful: 서운한, 상처받은",
+    "sentences": "Part of me feels sad.\nThey are always busy hanging out with their friends."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-22",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.16 Not Much Time Left Together",
+      "link": "https://blog.naver.com/witjung/224525989839?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Tue, 22 Dec 2026 07:35:07 +0900",
+      "vocab": "part of me: 한편으로는\nadolescence: 청소년기\ndisappointment: 실망\nhang out with: ~와 시간을 보내다\nhurtful: 서운한, 상처받은",
+      "sentences": "Part of me feels sad.\nThey are always busy hanging out with their friends."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-22)\n\n[오늘의 단어]\n- part of me: 한편으로는\n- adolescence: 청소년기\n- disappointment: 실망\n- hang out with: ~와 시간을 보내다\n- hurtful: 서운한, 상처받은\n- seaweed: 해초, 미역\n- levy: 추가 부담금, 부과하다\n- enthusiasm: 열정, 열의\n- drive: 운전하다, 차로\n- mourner: 문상객\n\n[오늘의 문장]\n- Part of me feels sad.\n- They are always busy hanging out with their friends.\n- It's about an hour's drive from my home.\n- During the drive, my nausea got so bad that we had to pull over.\n- Nothing beats them for quenching your thirst.\n"
+}
