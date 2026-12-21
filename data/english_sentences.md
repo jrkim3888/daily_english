@@ -1,5 +1,13 @@
 # ✍ 외울 문장 정리
 
+- We have no choice but to double park.
+- I keep my phone on silent.
+- Let's keep the sound on on our phones.
+
+- He was usually a quiet man.
+- That was completely unlike him.
+- My father-in-law kept insisting that I try some.
+
 - I placed an order with them again.
 - You can use AI to come up with a design yourself.
 

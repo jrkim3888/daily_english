@@ -1,9 +1,9 @@
 {
   "date": "2026-12-21",
-  "archivedAt": "2026-12-20T23:30:00.690871Z",
+  "archivedAt": "2026-12-21T12:43:58.170489Z",
   "today_study": {
     "date": "2026-12-21",
-    "generatedAt": "2026-12-20T23:30:00.312537Z",
+    "generatedAt": "2026-12-21T12:43:56.322622Z",
     "vocab": [
       "fluently: 유창하게, 완만하게",
       "accomplishment: 업적, 공적, 재주, 완수",
@@ -21,7 +21,25 @@
       "sentencePool": 756
     }
   },
-  "today_delta": {},
-  "deltas": [],
-  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-21)\n\n[오늘의 단어]\n- fluently: 유창하게, 완만하게\n- accomplishment: 업적, 공적, 재주, 완수\n- keep ~ down: 억제하다, 토하지 않다\n- checkup: 건강 검진\n- criticism: 비판\n\n[오늘의 문장]\n- I went in for a checkup this winter before last.\n- It really hit me.\n- I took up skiing, a winter sport.\n"
+  "today_delta": {
+    "date": "2026-12-21",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.15 The Stress of Double Parking",
+    "link": "https://blog.naver.com/witjung/224524571008?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Mon, 21 Dec 2026 07:35:13 +0900",
+    "vocab": "double park: 이중 주차\nin-laws: 시부모\nfine: 벌금\non slient: 무음으로\nwindshield: 앞유리\njot down: 적어두다",
+    "sentences": "We have no choice but to double park.\nI keep my phone on silent.\nLet's keep the sound on on our phones."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-21",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.15 The Stress of Double Parking",
+      "link": "https://blog.naver.com/witjung/224524571008?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Mon, 21 Dec 2026 07:35:13 +0900",
+      "vocab": "double park: 이중 주차\nin-laws: 시부모\nfine: 벌금\non slient: 무음으로\nwindshield: 앞유리\njot down: 적어두다",
+      "sentences": "We have no choice but to double park.\nI keep my phone on silent.\nLet's keep the sound on on our phones."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-21)\n\n[오늘의 단어]\n- double park: 이중 주차\n- in-laws: 시부모\n- fine: 벌금\n- on slient: 무음으로\n- windshield: 앞유리\n- jot down: 적어두다\n- fluently: 유창하게, 완만하게\n- accomplishment: 업적, 공적, 재주, 완수\n- keep ~ down: 억제하다, 토하지 않다\n- checkup: 건강 검진\n- criticism: 비판\n\n[오늘의 문장]\n- We have no choice but to double park.\n- I keep my phone on silent.\n- Let's keep the sound on on our phones.\n- I went in for a checkup this winter before last.\n- It really hit me.\n- I took up skiing, a winter sport.\n"
 }

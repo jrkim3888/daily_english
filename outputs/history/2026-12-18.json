@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "archivedAt": "2026-12-17T23:30:00.651736Z",
+  "archivedAt": "2026-12-21T12:43:56.869099Z",
   "today_study": {
     "date": "2026-12-18",
     "generatedAt": "2026-12-17T23:30:00.177271Z",
@@ -21,7 +21,25 @@
       "sentencePool": 756
     }
   },
-  "today_delta": {},
-  "deltas": [],
+  "today_delta": {
+    "date": "2026-12-18",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.14 A Dish from My Father-in-Law",
+    "link": "https://blog.naver.com/witjung/224521148234?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Fri, 18 Dec 2026 07:42:20 +0900",
+    "vocab": "spoon worm: 개불\ngross: 역겨운\nchoke up: 목이 메이다\nslightly: 약간\nshut my eyes: 눈을 감다\nunlike: ~와 다른\ninsist: 주장하다, 우기다",
+    "sentences": "He was usually a quiet man.\nThat was completely unlike him.\nMy father-in-law kept insisting that I try some."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-18",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.14 A Dish from My Father-in-Law",
+      "link": "https://blog.naver.com/witjung/224521148234?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Fri, 18 Dec 2026 07:42:20 +0900",
+      "vocab": "spoon worm: 개불\ngross: 역겨운\nchoke up: 목이 메이다\nslightly: 약간\nshut my eyes: 눈을 감다\nunlike: ~와 다른\ninsist: 주장하다, 우기다",
+      "sentences": "He was usually a quiet man.\nThat was completely unlike him.\nMy father-in-law kept insisting that I try some."
+    }
+  ],
   "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-18)\n\n[오늘의 단어]\n- exhausted: 기진맥진한, 탈진한, 고갈된\n- continuously: 계속적으로\n- frugally: 검소하게\n- eyelash: 속눈썹\n- fraudulent: 사기를 치는\n\n[오늘의 문장]\n- Stay away from electronic devices when you are exhausted.\n- I should have kept my cool but it's not easy.\n- After giving it a lot of thought, we decided.\n"
 }

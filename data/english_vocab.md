@@ -2,6 +2,15 @@
 
 ## Words
 
+- in-laws: 시부모
+- fine: 벌금
+- windshield: 앞유리
+
+- gross: 역겨운
+- slightly: 약간
+- unlike: ~와 다른
+- insist: 주장하다, 우기다
+
 - niece: 조카
 - suggestion: 추천
 
@@ -2887,6 +2896,9 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+
+- jot down: 적어두다
+
 - come up with: 제시하다, ~을 구상하다
 
 - look something up: 찾아보다
@@ -3201,6 +3213,12 @@
 - put ~ off: 미루다
 
 ## Idioms
+- double park: 이중 주차
+- on slient: 무음으로
+
+- spoon worm: 개불
+- shut my eyes: 눈을 감다
+
 - place an order with: 주문을 넣다
 
 - at a loss: 모르는
