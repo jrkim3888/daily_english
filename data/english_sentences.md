@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- That one thought helped me get back on my feet.
+- That's how I've built up my English skills.
+- I finally made it on my 9th try.
+
 - Part of me feels sad.
 - They are always busy hanging out with their friends.
 

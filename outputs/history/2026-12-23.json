@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-23",
+  "archivedAt": "2026-12-22T23:30:01.284441Z",
+  "today_study": {
+    "date": "2026-12-23",
+    "generatedAt": "2026-12-22T23:30:00.110169Z",
+    "vocab": [
+      "lush: 무성한, 우거진, 멋진",
+      "surprisingly: 놀랍도록",
+      "purchasing: 구매",
+      "reignite: 재점화하다",
+      "shyness: 수줍음, 숫기 없음"
+    ],
+    "sentences": [
+      "I could truly feel the wonder of nature.",
+      "That was completely unlike him.",
+      "All the waiting had been worth it."
+    ],
+    "counts": {
+      "vocabPool": 3227,
+      "sentencePool": 764
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-23",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.17 Nine Tries, One Dream",
+    "link": "https://blog.naver.com/witjung/224527413491?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Wed, 23 Dec 2026 07:32:41 +0900",
+    "vocab": "permanent: 영구적인\nget back on my feet: 다시 일어서다\nkeep up with: 시류를 따르다, 정기적으로 ~하다\nbuid up: 차근차근 향상하다\nmake it: 성공하다",
+    "sentences": "That one thought helped me get back on my feet.\nThat's how I've built up my English skills.\nI finally made it on my 9th try."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-23",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.17 Nine Tries, One Dream",
+      "link": "https://blog.naver.com/witjung/224527413491?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Wed, 23 Dec 2026 07:32:41 +0900",
+      "vocab": "permanent: 영구적인\nget back on my feet: 다시 일어서다\nkeep up with: 시류를 따르다, 정기적으로 ~하다\nbuid up: 차근차근 향상하다\nmake it: 성공하다",
+      "sentences": "That one thought helped me get back on my feet.\nThat's how I've built up my English skills.\nI finally made it on my 9th try."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-23)\n\n[오늘의 단어]\n- permanent: 영구적인\n- get back on my feet: 다시 일어서다\n- keep up with: 시류를 따르다, 정기적으로 ~하다\n- buid up: 차근차근 향상하다\n- make it: 성공하다\n- lush: 무성한, 우거진, 멋진\n- surprisingly: 놀랍도록\n- purchasing: 구매\n- reignite: 재점화하다\n- shyness: 수줍음, 숫기 없음\n\n[오늘의 문장]\n- That one thought helped me get back on my feet.\n- That's how I've built up my English skills.\n- I finally made it on my 9th try.\n- I could truly feel the wonder of nature.\n- That was completely unlike him.\n- All the waiting had been worth it.\n"
+}

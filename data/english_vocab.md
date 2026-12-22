@@ -2899,6 +2899,10 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+
+- keep up with: 시류를 따르다, 정기적으로 ~하다
+- buid up: 차근차근 향상하다
+
 - hang out with: ~와 시간을 보내다
 
 - jot down: 적어두다
@@ -3217,6 +3221,8 @@
 - put ~ off: 미루다
 
 ## Idioms
+- get back on my feet: 다시 일어서다
+- make it: 성공하다
 
 - part of me: 한편으로는
 
