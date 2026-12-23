@@ -1,6 +1,9 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- manageable: 감당할 수 있는
+
 - adolescence: 청소년기
 - disappointment: 실망
 - hurtful: 서운한, 상처받은
@@ -3221,6 +3224,11 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- get into the habit: 습관을 들이다
+- look back at: ~을 되돌아보다
+- work up a sweat: 땀 흘리다
+
 - get back on my feet: 다시 일어서다
 - make it: 성공하다
 

@@ -1,5 +1,10 @@
 # ✍ 외울 문장 정리
 
+- Once I got into the habit, it became pretty manageable.
+- When I look back at my old books, I'm surprised.
+- It really helps me relieve stress when I work up a sweat.
+- Your fifties are just around the corner.
+
 - That one thought helped me get back on my feet.
 - That's how I've built up my English skills.
 - I finally made it on my 9th try.
