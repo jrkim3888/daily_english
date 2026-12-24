@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "archivedAt": "2026-12-24T23:30:00.510172Z",
+  "today_study": {
+    "date": "2026-12-25",
+    "generatedAt": "2026-12-24T23:30:00.103358Z",
+    "vocab": [
+      "snorkeling: 스노클링",
+      "athlete: 선수",
+      "scrap paper: 이면지",
+      "dusting: 먼지 털기",
+      "bestie: 친한 친구"
+    ],
+    "sentences": [
+      "Once I got into the habit, it became pretty manageable.",
+      "I had to wait for two whole hours.",
+      "Now I have developed the habit of double-checking the laundry before I start the machine."
+    ],
+    "counts": {
+      "vocabPool": 3235,
+      "sentencePool": 771
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-25)\n\n[오늘의 단어]\n- snorkeling: 스노클링\n- athlete: 선수\n- scrap paper: 이면지\n- dusting: 먼지 털기\n- bestie: 친한 친구\n\n[오늘의 문장]\n- Once I got into the habit, it became pretty manageable.\n- I had to wait for two whole hours.\n- Now I have developed the habit of double-checking the laundry before I start the machine.\n"
+}
