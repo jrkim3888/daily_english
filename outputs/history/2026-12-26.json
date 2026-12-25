@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-26",
+  "archivedAt": "2026-12-25T23:30:00.480365Z",
+  "today_study": {
+    "date": "2026-12-26",
+    "generatedAt": "2026-12-25T23:30:00.082500Z",
+    "vocab": [
+      "overwhelming: 압도적인, 너무도 강력한, 저항하기 힘든",
+      "droplet: 작은 물방울",
+      "effect: 영향, 결과, 효과, 느낌, 가져오다",
+      "rare: 드문, 살짝 익힌",
+      "zinc: 아연"
+    ],
+    "sentences": [
+      "It suddenly felt overwhelming.",
+      "I agonized over it for a whole month.",
+      "I spend much less time watching TV than I used to."
+    ],
+    "counts": {
+      "vocabPool": 3235,
+      "sentencePool": 771
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-26)\n\n[오늘의 단어]\n- overwhelming: 압도적인, 너무도 강력한, 저항하기 힘든\n- droplet: 작은 물방울\n- effect: 영향, 결과, 효과, 느낌, 가져오다\n- rare: 드문, 살짝 익힌\n- zinc: 아연\n\n[오늘의 문장]\n- It suddenly felt overwhelming.\n- I agonized over it for a whole month.\n- I spend much less time watching TV than I used to.\n"
+}
