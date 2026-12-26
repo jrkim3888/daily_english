@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-27",
+  "archivedAt": "2026-12-26T23:30:00.487159Z",
+  "today_study": {
+    "date": "2026-12-27",
+    "generatedAt": "2026-12-26T23:30:00.083867Z",
+    "vocab": [
+      "split up: 헤어지다, 나뉘다",
+      "poached: 데친",
+      "bent: 구부러진, 휜",
+      "grandkid: 손주",
+      "bond: 유대, 접착시키다"
+    ],
+    "sentences": [
+      "Our members have split up.",
+      "He carefully came up to me and said he had a favor to ask.",
+      "I was so anxious that morning that I broke into a cold sweat."
+    ],
+    "counts": {
+      "vocabPool": 3235,
+      "sentencePool": 771
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-27)\n\n[오늘의 단어]\n- split up: 헤어지다, 나뉘다\n- poached: 데친\n- bent: 구부러진, 휜\n- grandkid: 손주\n- bond: 유대, 접착시키다\n\n[오늘의 문장]\n- Our members have split up.\n- He carefully came up to me and said he had a favor to ask.\n- I was so anxious that morning that I broke into a cold sweat.\n"
+}
