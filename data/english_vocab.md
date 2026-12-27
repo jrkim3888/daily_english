@@ -1,6 +1,8 @@
 # 📘 영어 단어 정리
 
 ## Words
+- landscapes: 풍경
+- vast: 어마어마 한
 
 - manageable: 감당할 수 있는
 
@@ -2902,6 +2904,7 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+- stand out: 눈에 띄다, 두드러지다, 기억에 남다
 
 - keep up with: 시류를 따르다, 정기적으로 ~하다
 - buid up: 차근차근 향상하다
@@ -3224,6 +3227,8 @@
 - put ~ off: 미루다
 
 ## Idioms
+- break down in tears: 울음을 터뜨리다
+- on one's own: 혼자서
 
 - get into the habit: 습관을 들이다
 - look back at: ~을 되돌아보다

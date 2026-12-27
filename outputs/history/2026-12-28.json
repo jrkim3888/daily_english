@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-28",
+  "archivedAt": "2026-12-27T23:30:01.286419Z",
+  "today_study": {
+    "date": "2026-12-28",
+    "generatedAt": "2026-12-27T23:30:00.102904Z",
+    "vocab": [
+      "accommodation: 거처, 숙소",
+      "deficit: 적자",
+      "investment: 투자",
+      "retrace: 되짚어 가다, 추적하다",
+      "come over: 건너오다"
+    ],
+    "sentences": [
+      "That's what keeps me motivated to keep studying.",
+      "I didn't give up and kept at it.",
+      "I plan to keep studying English in my free time so that one day I can work as an English teacher, too."
+    ],
+    "counts": {
+      "vocabPool": 3235,
+      "sentencePool": 771
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-28",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.21 Our Family's Trip Around the World",
+    "link": "https://blog.naver.com/witjung/224533315618?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Mon, 28 Dec 2026 07:45:02 +0900",
+    "vocab": "landscapes: 풍경\nvast: 어마어마 한\nset off: 출발하다\nmood: 기분\nbreak down in tears: 울음을 터뜨리다\non one's own: 혼자서\nstand out: 눈에 띄다, 두드러지다, 기억에 남다",
+    "sentences": "We finally set off on our trip.\nShe broke down in tears.\nWhat stand out the most from your trip around the world?"
+  },
+  "deltas": [
+    {
+      "date": "2026-12-28",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.21 Our Family's Trip Around the World",
+      "link": "https://blog.naver.com/witjung/224533315618?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Mon, 28 Dec 2026 07:45:02 +0900",
+      "vocab": "landscapes: 풍경\nvast: 어마어마 한\nset off: 출발하다\nmood: 기분\nbreak down in tears: 울음을 터뜨리다\non one's own: 혼자서\nstand out: 눈에 띄다, 두드러지다, 기억에 남다",
+      "sentences": "We finally set off on our trip.\nShe broke down in tears.\nWhat stand out the most from your trip around the world?"
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-28)\n\n[오늘의 단어]\n- landscapes: 풍경\n- vast: 어마어마 한\n- set off: 출발하다\n- mood: 기분\n- break down in tears: 울음을 터뜨리다\n- on one's own: 혼자서\n- stand out: 눈에 띄다, 두드러지다, 기억에 남다\n- accommodation: 거처, 숙소\n- deficit: 적자\n- investment: 투자\n- retrace: 되짚어 가다, 추적하다\n- come over: 건너오다\n\n[오늘의 문장]\n- We finally set off on our trip.\n- She broke down in tears.\n- What stand out the most from your trip around the world?\n- That's what keeps me motivated to keep studying.\n- I didn't give up and kept at it.\n- I plan to keep studying English in my free time so that one day I can work as an English teacher, too.\n"
+}

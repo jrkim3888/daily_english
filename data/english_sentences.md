@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- We finally set off on our trip.
+- She broke down in tears.
+- What stand out the most from your trip around the world?
+
 - Once I got into the habit, it became pretty manageable.
 - When I look back at my old books, I'm surprised.
 - It really helps me relieve stress when I work up a sweat.
