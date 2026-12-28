@@ -1,6 +1,10 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- afford: 여유가 되다, ~하면 안 되다, 제공하다
+- buddy: 단짝, 친구
+
 - landscapes: 풍경
 - vast: 어마어마 한
 
@@ -3227,6 +3231,11 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- at one's suggestion: ~의 권유로
+- feel bad: 마음이 불편하다
+- realize for oneself: 경험에 의해 스스로 깨닫다
+
 - break down in tears: 울음을 터뜨리다
 - on one's own: 혼자서
 

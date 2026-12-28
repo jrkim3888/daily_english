@@ -1,5 +1,10 @@
 # ✍ 외울 문장 정리
 
+- My family couldn't afford it.
+- I felt bad that I hadn't prepared her more.
+- She gets all excited.
+- You two are English study buddies now.
+
 - We finally set off on our trip.
 - She broke down in tears.
 - What stand out the most from your trip around the world?

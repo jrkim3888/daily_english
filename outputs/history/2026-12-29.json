@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-29",
+  "archivedAt": "2026-12-28T23:30:01.245078Z",
+  "today_study": {
+    "date": "2026-12-29",
+    "generatedAt": "2026-12-28T23:30:00.098765Z",
+    "vocab": [
+      "workload: 업무량, 작업량",
+      "intent: 의도",
+      "taxpayer: 납세자",
+      "diminishing: 절감하는",
+      "inspire: 고무하다, 영감을 주다"
+    ],
+    "sentences": [
+      "Reading outdoors felt a little awkward at first.",
+      "Blisters broke out on her hands and feet.",
+      "I can't tell you how touched I was by those words."
+    ],
+    "counts": {
+      "vocabPool": 3240,
+      "sentencePool": 774
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-29",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.22 My Daughter, the Foreign Lnaguage High Schooler",
+    "link": "https://blog.naver.com/witjung/224534822977?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Tue, 29 Dec 2026 07:40:50 +0900",
+    "vocab": "afford: 여유가 되다, ~하면 안 되다, 제공하다\nenroll: 입학하다\nat one's suggestion: ~의 권유로\nfeel bad: 마음이 불편하다\nrealize for oneself: 경험에 의해 스스로 깨닫다\nbuddy: 단짝, 친구",
+    "sentences": "My family couldn't afford it.\nI felt bad that I hadn't prepared her more.\nShe gets all excited.\nYou two are English study buddies now."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-29",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.22 My Daughter, the Foreign Lnaguage High Schooler",
+      "link": "https://blog.naver.com/witjung/224534822977?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Tue, 29 Dec 2026 07:40:50 +0900",
+      "vocab": "afford: 여유가 되다, ~하면 안 되다, 제공하다\nenroll: 입학하다\nat one's suggestion: ~의 권유로\nfeel bad: 마음이 불편하다\nrealize for oneself: 경험에 의해 스스로 깨닫다\nbuddy: 단짝, 친구",
+      "sentences": "My family couldn't afford it.\nI felt bad that I hadn't prepared her more.\nShe gets all excited.\nYou two are English study buddies now."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-29)\n\n[오늘의 단어]\n- afford: 여유가 되다, ~하면 안 되다, 제공하다\n- enroll: 입학하다\n- at one's suggestion: ~의 권유로\n- feel bad: 마음이 불편하다\n- realize for oneself: 경험에 의해 스스로 깨닫다\n- buddy: 단짝, 친구\n- workload: 업무량, 작업량\n- intent: 의도\n- taxpayer: 납세자\n- diminishing: 절감하는\n- inspire: 고무하다, 영감을 주다\n\n[오늘의 문장]\n- My family couldn't afford it.\n- I felt bad that I hadn't prepared her more.\n- She gets all excited.\n- You two are English study buddies now.\n- Reading outdoors felt a little awkward at first.\n- Blisters broke out on her hands and feet.\n- I can't tell you how touched I was by those words.\n"
+}
