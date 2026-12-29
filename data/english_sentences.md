@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- I want to spend more time on myself.
+- These days, I go running on my days off.
+- I love spending time all on my own.
+
 - My family couldn't afford it.
 - I felt bad that I hadn't prepared her more.
 - She gets all excited.

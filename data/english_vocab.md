@@ -1,6 +1,7 @@
 # 📘 영어 단어 정리
 
 ## Words
+- beyond: 저편에, 지나, 이상
 
 - afford: 여유가 되다, ~하면 안 되다, 제공하다
 - buddy: 단짝, 친구
@@ -2908,6 +2909,10 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+
+- day off: 쉬는 날
+- stress out: 스트레스를 받다
+
 - stand out: 눈에 띄다, 두드러지다, 기억에 남다
 
 - keep up with: 시류를 따르다, 정기적으로 ~하다
@@ -3231,6 +3236,7 @@
 - put ~ off: 미루다
 
 ## Idioms
+- on my own: 혼자서
 
 - at one's suggestion: ~의 권유로
 - feel bad: 마음이 불편하다

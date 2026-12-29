@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-30",
+  "archivedAt": "2026-12-29T23:30:01.273026Z",
+  "today_study": {
+    "date": "2026-12-30",
+    "generatedAt": "2026-12-29T23:30:00.103647Z",
+    "vocab": [
+      "participate: 참가하다",
+      "at a loss: 모르는",
+      "upturn: 호전",
+      "contrary: ~와 다른, 정반대되는",
+      "autograph: 사인, 사인을 해주다"
+    ],
+    "sentences": [
+      "Most classes are free of charge, so anyone can easily participate.",
+      "We try to be laid-back about it",
+      "I never felt fully satisfied with my skill level."
+    ],
+    "counts": {
+      "vocabPool": 3245,
+      "sentencePool": 778
+    }
+  },
+  "today_delta": {
+    "date": "2026-12-30",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.23 Learning to Enjoy My Own",
+    "link": "https://blog.naver.com/witjung/224536186556?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Wed, 30 Dec 2026 07:33:06 +0900",
+    "vocab": "relationship: 관계\nday off: 쉬는 날\nbeyond: 저편에, 지나, 이상\nstress out: 스트레스를 받다\non my own: 혼자서",
+    "sentences": "I want to spend more time on myself.\nThese days, I go running on my days off.\nI love spending time all on my own."
+  },
+  "deltas": [
+    {
+      "date": "2026-12-30",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.23 Learning to Enjoy My Own",
+      "link": "https://blog.naver.com/witjung/224536186556?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Wed, 30 Dec 2026 07:33:06 +0900",
+      "vocab": "relationship: 관계\nday off: 쉬는 날\nbeyond: 저편에, 지나, 이상\nstress out: 스트레스를 받다\non my own: 혼자서",
+      "sentences": "I want to spend more time on myself.\nThese days, I go running on my days off.\nI love spending time all on my own."
+    }
+  ],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2026-12-30)\n\n[오늘의 단어]\n- relationship: 관계\n- day off: 쉬는 날\n- beyond: 저편에, 지나, 이상\n- stress out: 스트레스를 받다\n- on my own: 혼자서\n- participate: 참가하다\n- at a loss: 모르는\n- upturn: 호전\n- contrary: ~와 다른, 정반대되는\n- autograph: 사인, 사인을 해주다\n\n[오늘의 문장]\n- I want to spend more time on myself.\n- These days, I go running on my days off.\n- I love spending time all on my own.\n- Most classes are free of charge, so anyone can easily participate.\n- We try to be laid-back about it\n- I never felt fully satisfied with my skill level.\n"
+}
