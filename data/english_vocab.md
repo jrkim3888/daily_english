@@ -1,6 +1,11 @@
 # 📘 영어 단어 정리
 
 ## Words
+
+- dragging: 질질 끄는
+- veterinarian: 수의사
+- Operations: Rescue the Injured Bird
+
 - beyond: 저편에, 지나, 이상
 
 - afford: 여유가 되다, ~하면 안 되다, 제공하다
@@ -2909,6 +2914,7 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+- crawling along: 엉금엉금 기어가다
 
 - day off: 쉬는 날
 - stress out: 스트레스를 받다
@@ -3236,6 +3242,12 @@
 - put ~ off: 미루다
 
 ## Idioms
+
+- at a loss: 어쩔 줄 모르는
+- white-backed woodpecker: 큰오색딱따구리
+- flap its wings: 날개짓 하다
+- such a thing: 이 같은
+
 - on my own: 혼자서
 
 - at one's suggestion: ~의 권유로

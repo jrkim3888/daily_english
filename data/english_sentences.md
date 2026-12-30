@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- We were at a loss about what to do.
+- Bird can't flap its wing.
+- Is there such a thing?
+
 - I want to spend more time on myself.
 - These days, I go running on my days off.
 - I love spending time all on my own.
