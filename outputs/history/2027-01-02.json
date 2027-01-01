@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "archivedAt": "2027-01-01T23:30:01.424793Z",
+  "today_study": {
+    "date": "2027-01-02",
+    "generatedAt": "2027-01-01T23:30:00.146387Z",
+    "vocab": [
+      "enthusiasm: 열정",
+      "incorporate: 포함하다",
+      "scolded: 야단맞다",
+      "saute: 재빨리 볶다",
+      "inflation: 인플레이션"
+    ],
+    "sentences": [
+      "I happily mulled over which one I should get.",
+      "Let's call it a day.",
+      "It was really lucky that everyone got to see a shark like that."
+    ],
+    "counts": {
+      "vocabPool": 3257,
+      "sentencePool": 784
+    }
+  },
+  "today_delta": {},
+  "deltas": [],
+  "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2027-01-02)\n\n[오늘의 단어]\n- enthusiasm: 열정\n- incorporate: 포함하다\n- scolded: 야단맞다\n- saute: 재빨리 볶다\n- inflation: 인플레이션\n\n[오늘의 문장]\n- I happily mulled over which one I should get.\n- Let's call it a day.\n- It was really lucky that everyone got to see a shark like that.\n"
+}

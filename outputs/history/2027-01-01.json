@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "archivedAt": "2026-12-31T23:30:00.514779Z",
+  "archivedAt": "2027-01-01T23:30:00.787933Z",
   "today_study": {
     "date": "2027-01-01",
     "generatedAt": "2026-12-31T23:30:00.103222Z",
@@ -21,7 +21,25 @@
       "sentencePool": 784
     }
   },
-  "today_delta": {},
-  "deltas": [],
+  "today_delta": {
+    "date": "2027-01-01",
+    "title": "EBS 라디오 입이 트이는 영어 - 12.25 Dancing at an Italian Festival",
+    "link": "https://blog.naver.com/witjung/224539841466?fromRss=true&trackingCode=rss",
+    "category": "영어",
+    "pubDate": "Fri, 01 Jan 2027 23:11:01 +0900",
+    "vocab": "folk : 민속의, 사람의\nparticipate in: ~에 참가하다\nparade: 퍼레이드, 행진\nresidents: 주민\npraise: 칭찬, 칭찬하다\nbroken English: 짧은 영어\nregret: 후회, 아쉬움",
+    "sentences": "The trip lasted about 20 days.\nI also had some regrets.\nThe locals went crazy when they saw the hanbok."
+  },
+  "deltas": [
+    {
+      "date": "2027-01-01",
+      "title": "EBS 라디오 입이 트이는 영어 - 12.25 Dancing at an Italian Festival",
+      "link": "https://blog.naver.com/witjung/224539841466?fromRss=true&trackingCode=rss",
+      "category": "영어",
+      "pubDate": "Fri, 01 Jan 2027 23:11:01 +0900",
+      "vocab": "folk : 민속의, 사람의\nparticipate in: ~에 참가하다\nparade: 퍼레이드, 행진\nresidents: 주민\npraise: 칭찬, 칭찬하다\nbroken English: 짧은 영어\nregret: 후회, 아쉬움",
+      "sentences": "The trip lasted about 20 days.\nI also had some regrets.\nThe locals went crazy when they saw the hanbok."
+    }
+  ],
   "message": "[알림][오늘의영어]\n오늘의 영어 공부 (2027-01-01)\n\n[오늘의 단어]\n- industrialize: 산업화하다\n- disperse: 흩어지다, 해산하다\n- warfare: 전투\n- acute: 급성\n- demanding: 힘든, 부담이 큰, 요구가 많은\n\n[오늘의 문장]\n- She already has a demanding job as a teacher.\n- As I have gotten older, the intense exercise has started to feel a bit too demanding.\n- I realized I didn't really have a talent for programming.\n"
 }

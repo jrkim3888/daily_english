@@ -1,5 +1,9 @@
 # ✍ 외울 문장 정리
 
+- The trip lasted about 20 days.
+- I also had some regrets.
+- The locals went crazy when they saw the hanbok.
+
 - We were at a loss about what to do.
 - Bird can't flap its wing.
 - Is there such a thing?

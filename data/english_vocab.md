@@ -1,6 +1,9 @@
 # 📘 영어 단어 정리
 
 ## Words
+- folk : 민속의, 사람의
+- parade: 퍼레이드, 행진
+- regret: 후회, 아쉬움
 
 - dragging: 질질 끄는
 - veterinarian: 수의사
@@ -2914,6 +2917,9 @@
 - traumatize: 정신적 외상을 초래하다, 엄청난 충격을 주다
 
 ## Phrasal Verbs
+
+- participate in: ~에 참가하다
+
 - crawling along: 엉금엉금 기어가다
 
 - day off: 쉬는 날
@@ -3242,6 +3248,7 @@
 - put ~ off: 미루다
 
 ## Idioms
+- broken English: 짧은 영어
 
 - at a loss: 어쩔 줄 모르는
 - white-backed woodpecker: 큰오색딱따구리
